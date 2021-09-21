@@ -8,7 +8,7 @@
 | /profile/{user_hash} | 自己紹介を表示。ニックネームごとに一意とする |
 | /admin/modifiers/* | 修飾子CRUD。要認証。 |
 | /admin/jobs/* | 職業CRUD。要認証。 |
-| /admin/levels/* | 職業CRUD。要認証。 |
+| /admin/levels/* | レベルCRUD。要認証。 |
 
 # 自己紹介の表示仕様
 
